@@ -1,5 +1,15 @@
 ## Welcome to the Architecture.
 As I type this I am eating ice-cream from a mug. *Weird life, weird code.* Like the great Intel Cpu's of your. My code sucks, but eventually it'll be useful despite that.
 
+As of current-past, I've just turned 16. I had to teach myself computers because I got kicked out of an actual digital class.
+
+## Known coding languages
+Python (intermediate).
+
+Html (intermediate) / Css (novice)
+
+### Want to learn
+Javascript, more Python, better Html/Css, C# / C++, React.
+
 ## Main workflow
-Brute-force, searching up things, looking through terribly-written documentation, and ~~vibe coding~~ AI *assistance*.
+Brute-force, skim-n-scan research, looking through terribly-written documentation, and ~~vibe coding~~ AI *assistance*.

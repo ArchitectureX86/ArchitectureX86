@@ -10,7 +10,7 @@ Python (intermediate).
 <br>Html (intermediate) / Css (novice)
 
 ### Want to learn
-<br>more Python,
+more Python,
 <br>better Html / Css,
 <br>Javascript / React,
 <br>C# and C++.

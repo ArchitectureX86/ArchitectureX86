@@ -1,5 +1,5 @@
 ## Welcome to the Architecture.
-As I type this I am eating ice-cream from a mug. *Weird life, weird code.* Like the great Intel Cpu's of your.
+As I type this, I am eating ice-cream from a mug. *Weird life, weird code.* Like the great Intel CPUs of your.
 <br>My code sucks, but eventually it'll be useful despite that.
 
 As of current-past, I've just turned 16.
